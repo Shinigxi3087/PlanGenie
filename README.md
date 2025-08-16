@@ -1,0 +1,2 @@
+# PlanGenie
+AI Daily Planner
